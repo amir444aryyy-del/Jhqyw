@@ -1,0 +1,3 @@
+# The Android build dependencies are declared in buildozer.spec.
+# This project uses Pygame, not Kivy.
+# On a desktop Python environment: pip install pygame

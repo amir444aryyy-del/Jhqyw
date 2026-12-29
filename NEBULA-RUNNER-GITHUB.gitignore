@@ -1,0 +1,6 @@
+.buildozer/
+bin/
+.gradle/
+__pycache__/
+*.pyc
+.DS_Store
